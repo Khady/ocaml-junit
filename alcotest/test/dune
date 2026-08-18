@@ -22,5 +22,7 @@
  (alias runtest)
  (package junit_alcotest)
  (action
-  (diff %{dep:alcotest_report.expected} %{dep:alcotest_report_normalized.xml}))
+  (diff
+   %{dep:alcotest_report.expected}
+   %{dep:alcotest_report_normalized.xml}))
  (deps alcotest_report.exe))
